@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Проводник по темноте</title>
+    <meta
+      name="claude:search"
+      content="Интерактивная 3D-открытка: уютная зимняя деревня и гном с фонарём. Нужно зажечь свет, найти три письма и довести гнома до нарядной ёлки. Interactive 3D holiday greeting card."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <div class="l" id="sky"></div>
+    <div class="l" id="warm"></div>
+    <div class="aur"></div>
+    <canvas id="c"></canvas>
+    <div class="l" id="vig"></div>
+    <div id="msg" class="card"></div>
+    <div id="hint"></div>
+    <div id="modal">
+      <div class="card">
+        <h2></h2>
+        <p></p>
+        <button class="btn">Закрыть</button>
+      </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
